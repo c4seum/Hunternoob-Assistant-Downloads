@@ -1,1 +1,1 @@
-{ "version": "1.0.3", "notes": "Fixes an error after which the app saw no more animals. There is an installer now; leave the app open while you run it and it takes over your settings.", "feedback": "https://hunternoob-feedback.c4seum.workers.dev/" }
+{ "version": "1.0.4", "notes": "An animal you just harvested no longer comes back in Dead or Wounded. Download the new Setup and open it; it closes the app and keeps your settings.", "feedback": "https://hunternoob-feedback.c4seum.workers.dev/" }
