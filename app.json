@@ -1,1 +1,1 @@
-{ "version": "1.0.2", "notes": "Medal bars in real metal, possible medals in Recently Spotted, and a better verdict for dead animals.", "feedback": "https://hunternoob-feedback.c4seum.workers.dev/" }
+{ "version": "1.0.3", "notes": "Fixes an error after which the app saw no more animals. There is an installer now; leave the app open while you run it and it takes over your settings.", "feedback": "https://hunternoob-feedback.c4seum.workers.dev/" }
