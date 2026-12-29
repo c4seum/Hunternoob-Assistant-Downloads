@@ -1,1 +1,6 @@
-{ "version": "1.0.4", "notes": "An animal you just harvested no longer comes back in Dead or Wounded. Download the new Setup and open it; it closes the app and keeps your settings.", "feedback": "https://hunternoob-feedback.c4seum.workers.dev/" }
+{
+  "version": "1.0.5",
+  "notes": "The app can now update itself: click the version number at the top right. Download this version yourself one more time; Setup closes the app and keeps your settings.",
+  "feedback": "https://hunternoob-feedback.c4seum.workers.dev/",
+  "sha256": "605739b6a10b82ebe8326979f8dd8359bfac86bcd9fa47a67d9f9e3e8fcd9ce8"
+}
